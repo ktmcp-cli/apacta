@@ -1,0 +1,99 @@
+{
+  "slug": "apacta",
+  "title": "Apacta",
+  "description": "API for a tool to craftsmen used to register working hours, material usage and quality assurance.\n# Endpoint\nThe endpoint `https://app.apacta.com/api/v1` should be used to communicate with the API. AP",
+  "base_url": "https://app.apacta.com/api/v1",
+  "endpoints": [
+    {
+      "path": "/activities",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Get a list of activities"
+    },
+    {
+      "path": "/activities",
+      "method": "POST",
+      "operation_id": "",
+      "summary": "Create an activity"
+    },
+    {
+      "path": "/activities/bulkDelete",
+      "method": "DELETE",
+      "operation_id": "",
+      "summary": "Bulk delete activities"
+    },
+    {
+      "path": "/activities/{activity_id}",
+      "method": "DELETE",
+      "operation_id": "",
+      "summary": "Delete an activity"
+    },
+    {
+      "path": "/activities/{activity_id}",
+      "method": "PUT",
+      "operation_id": "",
+      "summary": "Edit an activity"
+    },
+    {
+      "path": "/cities",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Get list of cities supported in Apacta"
+    },
+    {
+      "path": "/cities/{city_id}",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Get details about one city"
+    },
+    {
+      "path": "/clocking_records",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Get a list of clocking records"
+    },
+    {
+      "path": "/clocking_records",
+      "method": "POST",
+      "operation_id": "",
+      "summary": "Create clocking record for authenticated user"
+    },
+    {
+      "path": "/clocking_records/checkout",
+      "method": "POST",
+      "operation_id": "",
+      "summary": "Checkout active clocking record for authenticated user"
+    },
+    {
+      "path": "/clocking_records/{clocking_record_id}",
+      "method": "DELETE",
+      "operation_id": "",
+      "summary": "Delete a clocking record"
+    },
+    {
+      "path": "/clocking_records/{clocking_record_id}",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Details of 1 clocking_record"
+    },
+    {
+      "path": "/clocking_records/{clocking_record_id}",
+      "method": "PUT",
+      "operation_id": "",
+      "summary": "Edit a clocking record"
+    },
+    {
+      "path": "/companies",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "Get a list of companies"
+    },
+    {
+      "path": "/companies/subscription_self_service",
+      "method": "GET",
+      "operation_id": "",
+      "summary": "URL for subscription selfservice"
+    }
+  ],
+  "spec_url": "https://api.apis.guru/v2/specs/apacta.com/0.0.42/openapi.json"
+}
